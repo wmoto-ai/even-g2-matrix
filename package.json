@@ -14,10 +14,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@evenrealities/even_hub_sdk": "^0.0.12"
+    "@evenrealities/even_hub_sdk": "^0.0.16"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
-    "vite": "^7.3.7"
+    "vite": "^7.3.8"
   }
 }
